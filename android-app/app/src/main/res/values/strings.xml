@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LanDrop</string>
+    <string name="subtitle">مشاركة الملفات على الشبكة المحلية</string>
+    <string name="pick_file">اختر ملفاً للمشاركة</string>
+    <string name="no_file">لم يتم اختيار ملف بعد</string>
+    <string name="share_start">مشاركة على الشبكة</string>
+    <string name="share_stop">إيقاف المشاركة</string>
+    <string name="direct_open">فتح الملف مباشرة عند فتح الرابط</string>
+    <string name="copy_url">نسخ الرابط</string>
+</resources>
